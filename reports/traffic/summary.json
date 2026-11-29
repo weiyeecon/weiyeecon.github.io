@@ -2,18 +2,14 @@
   "schema_version": 1,
   "mode": "public_aggregate",
   "timezone": "America/New_York",
-  "as_of_hour": "2026-11-28T22",
+  "as_of_hour": "2026-11-29T08",
   "period": {
-    "start": "2026-10-30",
-    "end": "2026-11-28"
+    "start": "2026-10-31",
+    "end": "2026-11-29"
   },
   "metric": "pageviews",
-  "total_pageviews": 160,
+  "total_pageviews": 149,
   "daily": [
-    {
-      "day": "2026-10-30",
-      "pageviews": 11
-    },
     {
       "day": "2026-10-31",
       "pageviews": 1
@@ -129,129 +125,13 @@
     {
       "day": "2026-11-28",
       "pageviews": 1
+    },
+    {
+      "day": "2026-11-29",
+      "pageviews": 0
     }
   ],
   "hourly": [
-    {
-      "day": "2026-11-22",
-      "hour": 0,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 1,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 2,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 3,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 4,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 5,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 6,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 7,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 8,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 9,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 10,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 11,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 12,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 13,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 14,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 15,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 16,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 17,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 18,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 19,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 20,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 21,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 22,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-22",
-      "hour": 23,
-      "pageviews": 0
-    },
     {
       "day": "2026-11-23",
       "hour": 0,
@@ -961,19 +841,69 @@
       "day": "2026-11-28",
       "hour": 21,
       "pageviews": 0
+    },
+    {
+      "day": "2026-11-28",
+      "hour": 22,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-28",
+      "hour": 23,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-29",
+      "hour": 0,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-29",
+      "hour": 1,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-29",
+      "hour": 2,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-29",
+      "hour": 3,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-29",
+      "hour": 4,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-29",
+      "hour": 5,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-29",
+      "hour": 6,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-11-29",
+      "hour": 7,
+      "pageviews": 0
     }
   ],
   "geography": {
     "period": {
-      "start": "2026-10-29",
-      "end": "2026-11-27"
+      "start": "2026-10-30",
+      "end": "2026-11-28"
     },
     "minimum_count": 5,
     "rounding": 5,
     "countries": [
       {
         "country": "US",
-        "pageviews": 145
+        "pageviews": 130
       },
       {
         "country": "CA",
@@ -988,17 +918,12 @@
       {
         "region_code": "NY",
         "region": "New York",
-        "pageviews": 95
+        "pageviews": 85
       },
       {
         "region_code": "NJ",
         "region": "New Jersey",
         "pageviews": 15
-      },
-      {
-        "region_code": "CA",
-        "region": "California",
-        "pageviews": 5
       },
       {
         "region_code": "IA",
@@ -1022,7 +947,7 @@
         "region_code": "NY",
         "region": "New York",
         "city": "New York City",
-        "pageviews": 80
+        "pageviews": 70
       },
       {
         "country": "CA",

@@ -37,6 +37,7 @@ description: Essays by Wei Ye on digital money, banking, and financial regulatio
       }
     </script>
     <script defer src="{{ '/assets/js/academic.js' | relative_url }}"></script>
+    <script defer src="{{ '/assets/js/writing.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
   </head>
   <body class="writing-page">
     <a class="skip-link" href="#main-content">Skip to content</a>
@@ -75,18 +76,92 @@ description: Essays by Wei Ye on digital money, banking, and financial regulatio
         </div>
         <a class="writing-follow" href="{{ site.data.writing.profile_url | escape }}" target="_blank" rel="noopener noreferrer">Follow on Substack</a>
       </header>
-      <section class="writing-list" aria-label="Published essays">
-        {% for essay in site.data.writing.essays %}
-        <article>
-          <a class="writing-entry" href="{{ essay.url | escape }}" target="_blank" rel="noopener noreferrer">
-            <div>
-              <p class="writing-kicker">Substack essay</p>
-              <h2>{{ essay.title | escape }}</h2>
+      <section class="writing-archive" aria-label="Writing archive">
+        <div class="writing-tools" hidden>
+          <div class="writing-filters">
+            <label class="writing-field">
+              <span>Topic</span>
+              <span class="writing-select">
+                <select id="writing-topic" aria-controls="writing-items">
+                  <option value="">All topics</option>
+                </select>
+              </span>
+            </label>
+            <label class="writing-field">
+              <span>Sort by</span>
+              <span class="writing-select">
+                <select id="writing-sort" aria-controls="writing-items">
+                  <optgroup label="Date added">
+                    <option value="newest">Newest first</option>
+                    <option value="oldest">Oldest first</option>
+                  </optgroup>
+                  <optgroup label="Alphabetical">
+                    <option value="topic">Topic A–Z</option>
+                    <option value="title">Title A–Z</option>
+                  </optgroup>
+                </select>
+              </span>
+            </label>
+          </div>
+          <div class="writing-display">
+            <span id="writing-count" role="status" aria-live="polite" aria-atomic="true"></span>
+            <div class="writing-views" role="group" aria-label="Archive view">
+              <button type="button" data-view="grid" aria-pressed="true" aria-controls="writing-items">
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="M2 2h4.5v4.5H2zM9.5 2H14v4.5H9.5zM2 9.5h4.5V14H2zM9.5 9.5H14V14H9.5z" />
+                </svg>
+                Grid
+              </button>
+              <button type="button" data-view="list" aria-pressed="false" aria-controls="writing-items">
+                <svg viewBox="0 0 16 16" aria-hidden="true" focusable="false">
+                  <path d="M2 3h2m2 0h8M2 8h2m2 0h8M2 13h2m2 0h8" />
+                </svg>
+                List
+              </button>
             </div>
-            <span class="writing-read">Read the essay</span>
-          </a>
-        </article>
-        {% endfor %}
+          </div>
+        </div>
+        {% assign entries = site.data.writing.essays | sort: 'added' | reverse %}
+        <ul class="writing-items" id="writing-items" data-view="grid" aria-label="Articles">
+          {% for essay in entries %}
+          <li>
+            <article class="writing-card">
+              {% if essay.cover %} {% assign cover = essay.cover | prepend: '/assets/img/' %} {% assign extension = essay.cover | split: '.' | last |
+              prepend: '.' %} {% assign stem = cover | remove: extension %}
+              <picture class="writing-cover">
+                <source
+                  type="image/webp"
+                  srcset="{{ stem | append: '-480.webp' | relative_url }} 480w, {{ stem | append: '-800.webp' | relative_url }} 800w"
+                  sizes="(max-width: 500px) 90vw, 320px"
+                />
+                <img src="{{ cover | relative_url }}" alt="{{ essay.cover_alt | default: '' | escape }}" loading="lazy" decoding="async" />
+              </picture>
+              {% else %}
+              <div class="writing-cover writing-cover-plain" aria-hidden="true">
+                <svg viewBox="0 0 36 36" focusable="false">
+                  <path d="M9 4h13l6 6v22H9zM22 4v7h6M13 16h11m-11 5h11m-11 5h7" />
+                </svg>
+              </div>
+              {% endif %}
+              <div class="writing-card-body">
+                <p class="writing-tags">
+                  {% for topic in essay.topics %}
+                  <span class="writing-tag">{{ topic | escape }}</span>
+                  {% else %}
+                  <span class="writing-tag">General</span>
+                  {% endfor %}
+                </p>
+                <h2><a href="{{ essay.url | escape }}" target="_blank" rel="noopener noreferrer">{{ essay.title | escape }}</a></h2>
+                <p class="writing-byline">
+                  {% if essay.source %}<span>{{ essay.source | escape }}</span>{% endif %} {% if essay.added %}
+                  <span>Added <time datetime="{{ essay.added | date: '%Y-%m-%d' }}">{{ essay.added | date: '%b %-d, %Y' }}</time></span>
+                  {% endif %}
+                </p>
+              </div>
+            </article>
+          </li>
+          {% endfor %}
+        </ul>
       </section>
     </main>
     <footer class="site-footer">

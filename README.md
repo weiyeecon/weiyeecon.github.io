@@ -7,6 +7,7 @@ Personal academic website for Wei Ye, Ph.D. Candidate in Economics at Fordham Un
 ## Update content
 
 - `_pages/about.html`: biography, job market information, and recent activity.
+- `_data/writing.yml`: the [Other Writing](https://weiyeecon.github.io/other-writing/) archive. Add an entry under `essays` with `title`, `url`, `added` (ISO date added to this site), `source`, and `topics`. Any topic can be filtered; the first topic determines alphabetical topic order. For a cover, place a PNG or JPEG in `assets/img/` and set `cover` to its filename and `cover_alt` to a brief description. Entries without an image use the document illustration.
 - `_data/research.yml`: paper titles, authors, publication status, abstract, and links. This is the content source for the homepage highlights and research pages.
 - `_pages/research.html`: research page structure.
 - `_pages/teaching.html`: teaching and student mentoring.

@@ -15,6 +15,18 @@ description: Wei Ye is a Ph.D. candidate in Economics at Fordham University, res
     <meta name="description" content="{{ page.description | escape }}" />
     <meta name="author" content="Wei Ye" />
     <link rel="canonical" href="{{ page.url | absolute_url }}" />
+    <script>
+      // Keep bookmarks to the former homepage section working.
+      (() => {
+        function openWritingPage() {
+          if (window.location.hash === "#other-writing") {
+            window.location.replace("{{ '/other-writing/' | relative_url }}" + window.location.search);
+          }
+        }
+        openWritingPage();
+        window.addEventListener("hashchange", openWritingPage);
+      })();
+    </script>
     <link rel="icon" type="image/svg+xml" href="{{ '/assets/img/favicon.svg' | relative_url }}" />
     <script src="{{ '/assets/js/theme.js' | relative_url }}?v={{ site.time | date: '%s' }}"></script>
     <link rel="stylesheet" href="{{ '/assets/css/academic.css' | relative_url }}?v={{ site.time | date: '%s' }}" />
@@ -72,27 +84,12 @@ description: Wei Ye is a Ph.D. candidate in Economics at Fordham University, res
           <a href="{{ '/research/' | relative_url }}">Research</a>
           <a href="{{ '/teaching/' | relative_url }}">Teaching</a>
           <a href="{{ '/cv/' | relative_url }}">CV</a>
-          <a href="{{ '/#other-writing' | relative_url }}">Other Writing</a>
+          <a href="{{ '/other-writing/' | relative_url }}">Other Writing</a>
           <a class="nav-contact" href="mailto:wei.ye@fordham.edu">Contact <span aria-hidden="true">↗</span></a>
         </nav>
       </div>
     </header>
     <main id="main-content" class="wrap" tabindex="-1">
-      <section class="writing-banner" id="other-writing" aria-labelledby="writing-title">
-        <div class="writing-intro">
-          <p class="writing-kicker">Essays &amp; commentary</p>
-          <h2 id="writing-title">Other Writing</h2>
-          <p>Notes on digital money, banking, and financial regulation.</p>
-          <a class="writing-profile" href="{{ site.data.writing.profile_url }}" target="_blank" rel="noopener noreferrer">Follow on Substack</a>
-        </div>
-        <article class="writing-essay" aria-labelledby="writing-essay-title">
-          <p class="writing-kicker">On Substack · First essay</p>
-          <h3 id="writing-essay-title">
-            <a href="{{ site.data.writing.featured.url }}" target="_blank" rel="noopener noreferrer">{{ site.data.writing.featured.title }}</a>
-          </h3>
-          <a class="writing-read" href="{{ site.data.writing.featured.url }}" target="_blank" rel="noopener noreferrer">Read the essay</a>
-        </article>
-      </section>
       <section class="hero" aria-labelledby="profile-name">
         <div>
           <p class="eyebrow">Economics · Fordham University</p>

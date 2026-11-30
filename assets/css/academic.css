@@ -537,6 +537,9 @@ p {
   color: var(--accent);
   font-size: 0.875rem;
 }
+.writing-intro h1:last-child {
+  margin-bottom: 0;
+}
 .writing-follow {
   display: inline-block;
   padding: 0.55rem 1rem;

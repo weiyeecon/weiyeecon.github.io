@@ -182,7 +182,10 @@ description: Essays by Wei Ye on digital money, banking, and financial regulatio
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div class="footer-copy">
-          <span>© {{ 'now' | date: '%Y' }} Wei Ye · Content updated November 30, 2026</span>
+          <span
+            >© {{ 'now' | date: '%Y' }} Wei Ye{% if entries.first.added %} · Content updated {{ entries.first.added | date: '%B %-d, %Y' }}{% endif
+            %}</span
+          >
           <div class="footer-links">
             <a href="https://scholar.google.com/citations?user=IiMFt7oAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
             <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4797101" target="_blank" rel="noopener noreferrer">SSRN</a>

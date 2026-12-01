@@ -1,5 +1,12 @@
 profile_url: https://substack.com/@weistablecoin
 essays:
+  - title: "First-Week Observations on OKXICE — A Tokenized Securities Venue"
+    url: https://substack.com/home/post/p-227285629
+    added: "2026-12-01"
+    source: Substack
+    topics: [Tokenized securities, Market microstructure]
+    cover: okxice-first-week-hourly-volume.webp
+    cover_alt: Hourly OKXICE trading volume during its first week, with U.S. regular trading hours and market closures shaded.
   - title: "Fintech’s Race into Banking (II): A Bank Charter Is Just the Beginning"
     url: https://weistablecoin.substack.com/p/fintechs-race-into-banking-ii
     url_zh: https://weistablecoin.substack.com/p/963

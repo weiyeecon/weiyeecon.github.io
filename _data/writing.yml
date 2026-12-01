@@ -1,5 +1,13 @@
 profile_url: https://substack.com/@weistablecoin
 essays:
+  - title: "Fintech’s Race into Banking (II): A Bank Charter Is Just the Beginning"
+    url: https://weistablecoin.substack.com/p/fintechs-race-into-banking-ii
+    url_zh: https://weistablecoin.substack.com/p/963
+    added: "2026-11-30"
+    source: Substack
+    topics: [Bank charters, Fintech]
+    cover: fintech-charter-matrix-zh.webp
+    cover_alt: Chinese-language chart comparing bank charters by deposit and lending powers, Federal Reserve access, and federal safety-net coverage.
   - title: "Fintechs’ Race into Banking (I)"
     url: https://weistablecoin.substack.com/p/fintechs-race-into-banking-i
     added: "2026-11-29"

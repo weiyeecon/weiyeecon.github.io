@@ -125,23 +125,6 @@ description: Essays by Wei Ye on digital money, banking, and financial regulatio
           {% for essay in entries %}
           <li>
             <article class="writing-card">
-              {% if essay.cover %} {% assign cover = essay.cover | prepend: '/assets/img/' %} {% assign extension = essay.cover | split: '.' | last |
-              prepend: '.' %} {% assign stem = cover | remove: extension %}
-              <picture class="writing-cover">
-                <source
-                  type="image/webp"
-                  srcset="{{ stem | append: '-480.webp' | relative_url }} 480w, {{ stem | append: '-800.webp' | relative_url }} 800w"
-                  sizes="(max-width: 500px) 90vw, 320px"
-                />
-                <img src="{{ cover | relative_url }}" alt="{{ essay.cover_alt | default: '' | escape }}" loading="lazy" decoding="async" />
-              </picture>
-              {% else %}
-              <div class="writing-cover writing-cover-plain" aria-hidden="true">
-                <svg viewBox="0 0 36 36" focusable="false">
-                  <path d="M9 4h13l6 6v22H9zM22 4v7h6M13 16h11m-11 5h11m-11 5h7" />
-                </svg>
-              </div>
-              {% endif %}
               <div class="writing-card-body">
                 <p class="writing-tags">
                   {% for topic in essay.topics %}
@@ -157,6 +140,39 @@ description: Essays by Wei Ye on digital money, banking, and financial regulatio
                   {% endif %}
                 </p>
               </div>
+              <div class="writing-media{% if essay.url_zh %} writing-media-bilingual{% endif %}">
+                {% if essay.cover %} {% assign cover = essay.cover | prepend: '/assets/img/' %} {% assign extension = essay.cover | split: '.' | last
+                | prepend: '.' %}
+                <picture class="writing-cover">
+                  {% if site.imagemagick.enabled and site.imagemagick.input_formats contains extension %} {% assign stem = cover | remove: extension
+                  %}
+                  <source
+                    type="image/webp"
+                    srcset="{{ stem | append: '-480.webp' | relative_url }} 480w, {{ stem | append: '-800.webp' | relative_url }} 800w"
+                    sizes="(max-width: 500px) 90vw, 320px"
+                  />
+                  {% endif %}
+                  <img src="{{ cover | relative_url }}" alt="{{ essay.cover_alt | default: '' | escape }}" loading="lazy" decoding="async" />
+                </picture>
+                {% else %}
+                <div class="writing-cover writing-cover-plain" aria-hidden="true">
+                  <svg viewBox="0 0 36 36" focusable="false">
+                    <path d="M9 4h13l6 6v22H9zM22 4v7h6M13 16h11m-11 5h11m-11 5h7" />
+                  </svg>
+                </div>
+                {% endif %} {% if essay.url_zh %}
+                <a
+                  class="writing-translation"
+                  href="{{ essay.url_zh | escape }}"
+                  lang="zh-Hans"
+                  hreflang="zh-Hans"
+                  aria-label="中文版：{{ essay.title | escape }}"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >中文版</a
+                >
+                {% endif %}
+              </div>
             </article>
           </li>
           {% endfor %}
@@ -166,7 +182,7 @@ description: Essays by Wei Ye on digital money, banking, and financial regulatio
     <footer class="site-footer">
       <div class="wrap footer-inner">
         <div class="footer-copy">
-          <span>© {{ 'now' | date: '%Y' }} Wei Ye · Content updated November 29, 2026</span>
+          <span>© {{ 'now' | date: '%Y' }} Wei Ye · Content updated November 30, 2026</span>
           <div class="footer-links">
             <a href="https://scholar.google.com/citations?user=IiMFt7oAAAAJ&amp;hl=en" target="_blank" rel="noopener noreferrer">Google Scholar</a>
             <a href="https://papers.ssrn.com/sol3/cf_dev/AbsByAuth.cfm?per_id=4797101" target="_blank" rel="noopener noreferrer">SSRN</a>

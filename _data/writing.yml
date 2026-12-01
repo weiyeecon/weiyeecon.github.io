@@ -2,6 +2,7 @@ profile_url: https://substack.com/@weistablecoin
 essays:
   - title: "First-Week Observations on OKXICE — A Tokenized Securities Venue"
     url: https://substack.com/home/post/p-227285629
+    url_zh: https://substack.com/home/post/p-227281846
     added: "2026-12-01"
     source: Substack
     topics: [Tokenized securities, Market microstructure]

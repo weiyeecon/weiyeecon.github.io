@@ -2,22 +2,14 @@
   "schema_version": 1,
   "mode": "public_aggregate",
   "timezone": "America/New_York",
-  "as_of_hour": "2026-12-01T23",
+  "as_of_hour": "2026-12-03T00",
   "period": {
-    "start": "2026-11-02",
-    "end": "2026-12-01"
+    "start": "2026-11-04",
+    "end": "2026-12-03"
   },
   "metric": "pageviews",
-  "total_pageviews": 189,
+  "total_pageviews": 175,
   "daily": [
-    {
-      "day": "2026-11-02",
-      "pageviews": 20
-    },
-    {
-      "day": "2026-11-03",
-      "pageviews": 6
-    },
     {
       "day": "2026-11-04",
       "pageviews": 2
@@ -129,249 +121,17 @@
     {
       "day": "2026-12-01",
       "pageviews": 6
+    },
+    {
+      "day": "2026-12-02",
+      "pageviews": 12
+    },
+    {
+      "day": "2026-12-03",
+      "pageviews": 0
     }
   ],
   "hourly": [
-    {
-      "day": "2026-11-25",
-      "hour": 0,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 1,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 2,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 3,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 4,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 5,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 6,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 7,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 8,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 9,
-      "pageviews": 2
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 10,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 11,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 12,
-      "pageviews": 6
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 13,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 14,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 15,
-      "pageviews": 1
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 16,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 17,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 18,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 19,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 20,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 21,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 22,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-25",
-      "hour": 23,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 0,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 1,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 2,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 3,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 4,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 5,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 6,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 7,
-      "pageviews": 1
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 8,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 9,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 10,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 11,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 12,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 13,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 14,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 15,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 16,
-      "pageviews": 1
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 17,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 18,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 19,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 20,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 21,
-      "pageviews": 1
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 22,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-11-26",
-      "hour": 23,
-      "pageviews": 0
-    },
     {
       "day": "2026-11-27",
       "hour": 0,
@@ -966,19 +726,144 @@
       "day": "2026-12-01",
       "hour": 22,
       "pageviews": 0
+    },
+    {
+      "day": "2026-12-01",
+      "hour": 23,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 0,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 1,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 2,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 3,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 4,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 5,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 6,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 7,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 8,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 9,
+      "pageviews": 3
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 10,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 11,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 12,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 13,
+      "pageviews": 2
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 14,
+      "pageviews": 1
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 15,
+      "pageviews": 2
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 16,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 17,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 18,
+      "pageviews": 2
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 19,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 20,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 21,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 22,
+      "pageviews": 2
+    },
+    {
+      "day": "2026-12-02",
+      "hour": 23,
+      "pageviews": 0
     }
   ],
   "geography": {
     "period": {
-      "start": "2026-11-01",
-      "end": "2026-11-30"
+      "start": "2026-11-03",
+      "end": "2026-12-02"
     },
     "minimum_count": 5,
     "rounding": 5,
     "countries": [
       {
         "country": "US",
-        "pageviews": 160
+        "pageviews": 155
       },
       {
         "country": "CA",
@@ -993,12 +878,7 @@
       {
         "region_code": "NY",
         "region": "New York",
-        "pageviews": 105
-      },
-      {
-        "region_code": "NJ",
-        "region": "New Jersey",
-        "pageviews": 10
+        "pageviews": 110
       },
       {
         "region_code": "CA",
@@ -1032,20 +912,13 @@
         "region_code": "NY",
         "region": "New York",
         "city": "New York City",
-        "pageviews": 95
+        "pageviews": 100
       },
       {
         "country": "CA",
         "region_code": "ON",
         "region": "Ontario",
         "city": "Toronto",
-        "pageviews": 10
-      },
-      {
-        "country": "US",
-        "region_code": "NJ",
-        "region": "New Jersey",
-        "city": "Palisades Park",
         "pageviews": 10
       },
       {
@@ -1074,13 +947,6 @@
         "region_code": "OK",
         "region": "Oklahoma",
         "city": "Del City",
-        "pageviews": 5
-      },
-      {
-        "country": "US",
-        "region_code": "VA",
-        "region": "Virginia",
-        "city": "Ashburn",
         "pageviews": 5
       }
     ]

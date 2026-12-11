@@ -1,5 +1,13 @@
 profile_url: https://substack.com/@weistablecoin
 essays:
+  - title: "Second Week Observation of OKXICE"
+    url: https://weistablecoin.substack.com/p/second-week-observation-of-okxice
+    url_zh: https://weistablecoin.substack.com/p/okxice-e41
+    added: "2026-12-11"
+    source: Substack
+    topics: [Tokenized securities, Market microstructure]
+    cover: okxice-second-week-repricing.webp
+    cover_alt: Wallet A withdraws liquidity from the COIN pool, buys COIN to move the price, then restores liquidity in the same transaction.
   - title: "First-Week Observations on OKXICE — A Tokenized Securities Venue"
     url: https://substack.com/home/post/p-227285629
     url_zh: https://substack.com/home/post/p-227281846

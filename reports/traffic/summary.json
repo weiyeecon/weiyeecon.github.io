@@ -2,18 +2,14 @@
   "schema_version": 1,
   "mode": "public_aggregate",
   "timezone": "America/New_York",
-  "as_of_hour": "2026-12-13T09",
+  "as_of_hour": "2026-12-14T00",
   "period": {
-    "start": "2026-11-14",
-    "end": "2026-12-13"
+    "start": "2026-11-15",
+    "end": "2026-12-14"
   },
   "metric": "pageviews",
-  "total_pageviews": 168,
+  "total_pageviews": 173,
   "daily": [
-    {
-      "day": "2026-11-14",
-      "pageviews": 2
-    },
     {
       "day": "2026-11-15",
       "pageviews": 7
@@ -128,131 +124,15 @@
     },
     {
       "day": "2026-12-13",
+      "pageviews": 7
+    },
+    {
+      "day": "2026-12-14",
       "pageviews": 0
     }
   ],
   "hourly": [
     {
-      "day": "2026-12-07",
-      "hour": 0,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 1,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 2,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 3,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 4,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 5,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 6,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 7,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 8,
-      "pageviews": 2
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 9,
-      "pageviews": 1
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 10,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 11,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 12,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 13,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 14,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 15,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 16,
-      "pageviews": 2
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 17,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 18,
-      "pageviews": 1
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 19,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 20,
-      "pageviews": 1
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 21,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 22,
-      "pageviews": 0
-    },
-    {
-      "day": "2026-12-07",
-      "hour": 23,
-      "pageviews": 1
-    },
-    {
       "day": "2026-12-08",
       "hour": 0,
       "pageviews": 0
@@ -895,20 +775,95 @@
     {
       "day": "2026-12-13",
       "hour": 8,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 9,
+      "pageviews": 5
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 10,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 11,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 12,
+      "pageviews": 1
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 13,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 14,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 15,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 16,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 17,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 18,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 19,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 20,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 21,
+      "pageviews": 1
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 22,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-13",
+      "hour": 23,
       "pageviews": 0
     }
   ],
   "geography": {
     "period": {
-      "start": "2026-11-13",
-      "end": "2026-12-12"
+      "start": "2026-11-14",
+      "end": "2026-12-13"
     },
     "minimum_count": 5,
     "rounding": 5,
     "countries": [
       {
         "country": "US",
-        "pageviews": 150
+        "pageviews": 155
       },
       {
         "country": "CA",
@@ -919,7 +874,7 @@
       {
         "region_code": "NY",
         "region": "New York",
-        "pageviews": 100
+        "pageviews": 105
       },
       {
         "region_code": "MA",
@@ -929,11 +884,6 @@
       {
         "region_code": "CA",
         "region": "California",
-        "pageviews": 5
-      },
-      {
-        "region_code": "IA",
-        "region": "Iowa",
         "pageviews": 5
       },
       {
@@ -961,13 +911,6 @@
         "region": "Ontario",
         "city": "Toronto",
         "pageviews": 10
-      },
-      {
-        "country": "US",
-        "region_code": "IA",
-        "region": "Iowa",
-        "city": "Council Bluffs",
-        "pageviews": 5
       },
       {
         "country": "US",

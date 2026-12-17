@@ -1,5 +1,13 @@
 profile_url: https://substack.com/@weistablecoin
 essays:
+  - title: "Who Is Pricing Tokenized Securities? (Week 3 Observations on OKXICE)"
+    url: https://weistablecoin.substack.com/p/who-is-pricing-tokenized-securities
+    url_zh: https://weistablecoin.substack.com/p/5ad
+    added: "2026-12-16"
+    source: Substack
+    topics: [Tokenized securities, Market microstructure]
+    cover: okxice-week-3-programs.webp
+    cover_alt: How a price setter, an arbitrageur, and six liquidity bots interact in OKXICE pools as U.S. stock prices change.
   - title: "Second Week Observation of OKXICE"
     url: https://weistablecoin.substack.com/p/second-week-observation-of-okxice
     url_zh: https://weistablecoin.substack.com/p/okxice-e41

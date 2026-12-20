@@ -2,7 +2,7 @@
   "schema_version": 1,
   "mode": "public_aggregate",
   "timezone": "America/New_York",
-  "as_of_hour": "2026-12-20T13",
+  "as_of_hour": "2026-12-20T17",
   "period": {
     "start": "2026-11-21",
     "end": "2026-12-20"
@@ -915,6 +915,26 @@
     {
       "day": "2026-12-20",
       "hour": 12,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-20",
+      "hour": 13,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-20",
+      "hour": 14,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-20",
+      "hour": 15,
+      "pageviews": 0
+    },
+    {
+      "day": "2026-12-20",
+      "hour": 16,
       "pageviews": 0
     }
   ],

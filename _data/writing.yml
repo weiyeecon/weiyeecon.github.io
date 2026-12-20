@@ -1,5 +1,13 @@
 profile_url: https://substack.com/@weistablecoin
 essays:
+  - title: "Who Defends That Dollar at 2:00 a.m. on a Saturday?"
+    url: https://weistablecoin.substack.com/p/who-defends-that-dollar-at-200-am
+    url_zh: https://weistablecoin.substack.com/p/486
+    added: "2026-12-20"
+    source: Substack
+    topics: [Stablecoins, Bank charters]
+    cover: usd1-depeg-and-redemption.webp
+    cover_alt: Diagram of WLF’s borrowing on Dolomite, possible USD1 sales on an exchange, and redemption through BitGo.
   - title: "Who Is Pricing Tokenized Securities? (Week 3 Observations on OKXICE)"
     url: https://weistablecoin.substack.com/p/who-is-pricing-tokenized-securities
     url_zh: https://weistablecoin.substack.com/p/5ad

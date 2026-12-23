@@ -1,5 +1,13 @@
 profile_url: https://substack.com/@weistablecoin
 essays:
+  - title: "Who Actually Makes Money in Stablecoins? (Part 1)"
+    url: https://weistablecoin.substack.com/p/who-actually-makes-money-in-stablecoins
+    url_zh: https://weistablecoin.substack.com/p/abe
+    added: "2026-12-23"
+    source: Substack
+    topics: [Stablecoins, USDC, Reserve income, Bank charters]
+    cover: usdc-volume-and-reserve-income.webp
+    cover_alt: In Q3 2026, USDC onchain volume rose 49% year over year as Circle’s reserve income fell 7.5% and yields fell 61 basis points.
   - title: "Who Defends That Dollar at 2:00 a.m. on a Saturday?"
     url: https://weistablecoin.substack.com/p/who-defends-that-dollar-at-200-am
     url_zh: https://weistablecoin.substack.com/p/486

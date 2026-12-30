@@ -1,5 +1,13 @@
 profile_url: https://substack.com/@weistablecoin
 essays:
+  - title: "How Are Tokenized U.S. Stocks Priced on Weekends? (Part 1)"
+    url: https://weistablecoin.substack.com/p/how-are-tokenized-us-stocks-priced
+    url_zh: https://weistablecoin.substack.com/p/d5a
+    added: "2026-12-29"
+    source: Substack
+    topics: [Tokenized securities, Market microstructure, Weekend trading]
+    cover: mstr-token-holder-rights.webp
+    cover_alt: Comparison of holder rights and trading venues for tokens linked to Strategy (MSTR) on Binance, Coinbase, Robinhood, and OKXICE.
   - title: "Who Actually Makes Money in Stablecoins? (Part 2)"
     url: https://weistablecoin.substack.com/p/who-actually-makes-money-in-stablecoins-847
     url_zh: https://weistablecoin.substack.com/p/0ee

@@ -2,13 +2,13 @@
   "schema_version": 1,
   "mode": "public_aggregate",
   "timezone": "America/New_York",
-  "as_of_hour": "2027-01-01T07",
+  "as_of_hour": "2027-01-01T15",
   "period": {
     "start": "2026-12-03",
     "end": "2027-01-01"
   },
   "metric": "pageviews",
-  "total_pageviews": 164,
+  "total_pageviews": 168,
   "daily": [
     {
       "day": "2026-12-03",
@@ -128,7 +128,7 @@
     },
     {
       "day": "2027-01-01",
-      "pageviews": 0
+      "pageviews": 4
     }
   ],
   "hourly": [
@@ -885,6 +885,46 @@
     {
       "day": "2027-01-01",
       "hour": 6,
+      "pageviews": 0
+    },
+    {
+      "day": "2027-01-01",
+      "hour": 7,
+      "pageviews": 0
+    },
+    {
+      "day": "2027-01-01",
+      "hour": 8,
+      "pageviews": 0
+    },
+    {
+      "day": "2027-01-01",
+      "hour": 9,
+      "pageviews": 0
+    },
+    {
+      "day": "2027-01-01",
+      "hour": 10,
+      "pageviews": 0
+    },
+    {
+      "day": "2027-01-01",
+      "hour": 11,
+      "pageviews": 0
+    },
+    {
+      "day": "2027-01-01",
+      "hour": 12,
+      "pageviews": 0
+    },
+    {
+      "day": "2027-01-01",
+      "hour": 13,
+      "pageviews": 4
+    },
+    {
+      "day": "2027-01-01",
+      "hour": 14,
       "pageviews": 0
     }
   ],
